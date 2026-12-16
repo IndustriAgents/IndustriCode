@@ -1,0 +1,32 @@
+version: 2
+updates:
+- package-ecosystem: npm
+  directories:
+  - /
+  - /mcp-backend
+  schedule:
+    interval: monthly
+  open-pull-requests-limit: 1
+  groups:
+    maintenance:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+- package-ecosystem: uv
+  directories:
+  - /MCPs/MQTT-Project/mqtt-mock-server
+  - /MCPs/MQTT-Project/mqtt-python
+  - /MCPs/OPCUA-Project/opcua-local-server
+  - /MCPs/OPCUA-Project/opcua-mcp-server
+  schedule:
+    interval: monthly
+  open-pull-requests-limit: 1
+  groups:
+    maintenance:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
