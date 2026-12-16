@@ -1,5 +1,7 @@
 # IndustriCode
 
+[Get started](#getting-started) · [Usage](#usage) · [Security](SECURITY.md) · [Adapters](https://github.com/IndustriAgents/IndustriConnect#projects-overview)
+
 [![License: MIT](https://img.shields.io/github/license/IndustriAgents/IndustriCode)](LICENSE)
 [![MCP](https://img.shields.io/badge/Model_Context_Protocol-client-0b7285)](https://modelcontextprotocol.io)
 
@@ -18,14 +20,13 @@ Built with React, TypeScript, Vite and Tailwind CSS.
 
 ## Features
 
-- 🎨 **Beautiful UI** – Modern interface inspired by Claude Code with clean design  
-- 🌓 **Dark/Light Mode** – Seamless theme switching with system preference detection  
-- 🔌 **MCP Server Integration** – Connect and manage Model Context Protocol servers (MQTT, OPC UA, etc.)
-- ☁️ **Cloud LLM Support** – Talk to OpenAI GPT-5 models, Google Gemini, and Anthropic Claude  
-- 💻 **Local LLM Support (Ollama)** – Chat with local models running via Ollama  
-- 💬 **Interactive Chat** – Streaming‑style conversational UI with copy‑to‑clipboard  
-- 📝 **Session Management** – Simple session list to keep track of conversations  
-- 💾 **Local Storage** – Remembers chat backend and LLM configuration between visits
+- **Dark/Light Mode** – Seamless theme switching with system preference detection
+- **MCP Server Integration** – Connect and manage Model Context Protocol servers (MQTT, OPC UA, etc.)
+- **Cloud LLM Support** – Talk to OpenAI GPT-5 models, Google Gemini, and Anthropic Claude
+- **Local LLM Support (Ollama)** – Chat with local models running via Ollama
+- **Interactive Chat** – Streaming‑style conversational UI with copy‑to‑clipboard
+- **Session Management** – Simple session list to keep track of conversations
+- **Local Storage** – Remembers chat backend and LLM configuration between visits
 
 ## Getting Started
 
@@ -97,14 +98,14 @@ over a WebSocket.
 
 3. **Choose a Chat Backend**
    - In the top bar of the chat panel, select:
-     - `Cloud LLM (OpenAI GPT-5 / Gemini / Claude)` or  
+     - `Cloud LLM (OpenAI GPT-5 / Gemini / Claude)` or
      - `Local Ollama`
 
 4. **Configure Cloud LLMs**
    - Select a provider (OpenAI, Gemini, Anthropic)
    - Pick a model from the dropdown
    - Provide an API key either:
-     - via `.env` file (`VITE_OPENAI_API_KEY`, `VITE_GEMINI_API_KEY`, `VITE_ANTHROPIC_API_KEY`), or  
+     - via `.env` file (`VITE_OPENAI_API_KEY`, `VITE_GEMINI_API_KEY`, `VITE_ANTHROPIC_API_KEY`), or
      - directly in the UI when prompted
 
 5. **Configure Ollama**
@@ -165,3 +166,7 @@ vulnerability privately.
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
